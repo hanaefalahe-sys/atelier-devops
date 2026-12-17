@@ -11,6 +11,7 @@ function moyenne(notes) {
 }
 
 function mention(moy) {
+  if (moy >= 18) return "Excellent";
   if (moy >= 16) return "Très bien";
   if (moy >= 14) return "Bien";
   if (moy >= 12) return "Assez bien";
