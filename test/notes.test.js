@@ -18,3 +18,6 @@ test("mentions", () => {
   assert.strictEqual(mention(12), "Assez bien");
   assert.strictEqual(mention(9.99), "Non validé");
 });
+//test("test volontairement incorrect pour Quality Gate", () => {
+//  assert.strictEqual(mention(18), "Bien");
+//});
